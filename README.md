@@ -1,3 +1,3 @@
-# QT Scan website
+# File Scanner website
 
-Home page, privacy policy and terms for the QT Scan Android app, served with GitHub Pages.
+Home page, privacy policy and terms for the File Scanner Android app, served with GitHub Pages.
